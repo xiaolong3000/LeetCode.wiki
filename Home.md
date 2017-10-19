@@ -1,0 +1,2 @@
+Welcome to the LeetCode wiki!
+使用java来解决LeetCode问题，解决问题不是目的，在解决问题的过程中加深对java的理解才是目的
